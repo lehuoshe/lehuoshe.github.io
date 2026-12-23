@@ -1,0 +1,211 @@
+#EXTM3U
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-1 综合
+http://127.0.0.1:8899/live.m3u8?ch=cctv1
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-2 财经
+http://127.0.0.1:8899/live.m3u8?ch=cctv2
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-3 综艺
+http://127.0.0.1:8899/live.m3u8?ch=cctv3
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-4 中文国际
+http://127.0.0.1:8899/live.m3u8?ch=cctv4
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-5 体育
+http://127.0.0.1:8899/live.m3u8?ch=cctv5
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-5+ 体育赛事
+http://127.0.0.1:8899/live.m3u8?ch=cctv5p
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-6 电影
+http://127.0.0.1:8899/live.m3u8?ch=cctv6
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-7 国防军事
+http://127.0.0.1:8899/live.m3u8?ch=cctv7
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-8 电视剧
+http://127.0.0.1:8899/live.m3u8?ch=cctv8
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-9 纪录
+http://127.0.0.1:8899/live.m3u8?ch=cctv9
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-10 科教
+http://127.0.0.1:8899/live.m3u8?ch=cctv10
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-11 戏曲
+http://127.0.0.1:8899/live.m3u8?ch=cctv11
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-12 社会与法
+http://127.0.0.1:8899/live.m3u8?ch=cctv12
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-13 新闻
+http://127.0.0.1:8899/live.m3u8?ch=cctv13
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-14 少儿
+http://127.0.0.1:8899/live.m3u8?ch=cctv14
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-15 音乐
+http://127.0.0.1:8899/live.m3u8?ch=cctv15
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-16 奥林匹克
+http://127.0.0.1:8899/live.m3u8?ch=cctv16
+#EXTINF:-1 group-title="央视直播（自动）",CCTV-17 农业农村
+http://127.0.0.1:8899/live.m3u8?ch=cctv17
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-1 综合
+http://127.0.0.1:8899/live.m3u8?ch=cctv1&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-2 财经
+http://127.0.0.1:8899/live.m3u8?ch=cctv2&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-3 综艺
+http://127.0.0.1:8899/live.m3u8?ch=cctv3&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-4 中文国际
+http://127.0.0.1:8899/live.m3u8?ch=cctv4&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-5 体育
+http://127.0.0.1:8899/live.m3u8?ch=cctv5&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-5+ 体育赛事
+http://127.0.0.1:8899/live.m3u8?ch=cctv5p&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-6 电影
+http://127.0.0.1:8899/live.m3u8?ch=cctv6&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-7 国防军事
+http://127.0.0.1:8899/live.m3u8?ch=cctv7&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-8 电视剧
+http://127.0.0.1:8899/live.m3u8?ch=cctv8&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-9 纪录
+http://127.0.0.1:8899/live.m3u8?ch=cctv9&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-10 科教
+http://127.0.0.1:8899/live.m3u8?ch=cctv10&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-11 戏曲
+http://127.0.0.1:8899/live.m3u8?ch=cctv11&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-12 社会与法
+http://127.0.0.1:8899/live.m3u8?ch=cctv12&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-13 新闻
+http://127.0.0.1:8899/live.m3u8?ch=cctv13&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-14 少儿
+http://127.0.0.1:8899/live.m3u8?ch=cctv14&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-15 音乐
+http://127.0.0.1:8899/live.m3u8?ch=cctv15&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-16 奥林匹克
+http://127.0.0.1:8899/live.m3u8?ch=cctv16&br=pd
+#EXTINF:-1 group-title="央视直播 1080P",CCTV-17 农业农村
+http://127.0.0.1:8899/live.m3u8?ch=cctv17&br=pd
+#EXTINF:-1 group-title="央视直播 720P",CCTV-1 综合
+http://127.0.0.1:8899/live.m3u8?ch=cctv1&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-2 财经
+http://127.0.0.1:8899/live.m3u8?ch=cctv2&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-3 综艺
+http://127.0.0.1:8899/live.m3u8?ch=cctv3&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-4 中文国际
+http://127.0.0.1:8899/live.m3u8?ch=cctv4&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-5 体育
+http://127.0.0.1:8899/live.m3u8?ch=cctv5&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-5+ 体育赛事
+http://127.0.0.1:8899/live.m3u8?ch=cctv5p&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-6 电影
+http://127.0.0.1:8899/live.m3u8?ch=cctv6&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-7 国防军事
+http://127.0.0.1:8899/live.m3u8?ch=cctv7&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-8 电视剧
+http://127.0.0.1:8899/live.m3u8?ch=cctv8&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-9 纪录
+http://127.0.0.1:8899/live.m3u8?ch=cctv9&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-10 科教
+http://127.0.0.1:8899/live.m3u8?ch=cctv10&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-11 戏曲
+http://127.0.0.1:8899/live.m3u8?ch=cctv11&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-12 社会与法
+http://127.0.0.1:8899/live.m3u8?ch=cctv12&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-13 新闻
+http://127.0.0.1:8899/live.m3u8?ch=cctv13&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-14 少儿
+http://127.0.0.1:8899/live.m3u8?ch=cctv14&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-15 音乐
+http://127.0.0.1:8899/live.m3u8?ch=cctv15&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-16 奥林匹克
+http://127.0.0.1:8899/live.m3u8?ch=cctv16&br=td
+#EXTINF:-1 group-title="央视直播 720P",CCTV-17 农业农村
+http://127.0.0.1:8899/live.m3u8?ch=cctv17&br=td
+#EXTINF:-1 group-title="央视直播 480P",CCTV-1 综合
+http://127.0.0.1:8899/live.m3u8?ch=cctv1&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-2 财经
+http://127.0.0.1:8899/live.m3u8?ch=cctv2&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-3 综艺
+http://127.0.0.1:8899/live.m3u8?ch=cctv3&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-4 中文国际
+http://127.0.0.1:8899/live.m3u8?ch=cctv4&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-5 体育
+http://127.0.0.1:8899/live.m3u8?ch=cctv5&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-5+ 体育赛事
+http://127.0.0.1:8899/live.m3u8?ch=cctv5p&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-6 电影
+http://127.0.0.1:8899/live.m3u8?ch=cctv6&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-7 国防军事
+http://127.0.0.1:8899/live.m3u8?ch=cctv7&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-8 电视剧
+http://127.0.0.1:8899/live.m3u8?ch=cctv8&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-9 纪录
+http://127.0.0.1:8899/live.m3u8?ch=cctv9&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-10 科教
+http://127.0.0.1:8899/live.m3u8?ch=cctv10&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-11 戏曲
+http://127.0.0.1:8899/live.m3u8?ch=cctv11&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-12 社会与法
+http://127.0.0.1:8899/live.m3u8?ch=cctv12&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-13 新闻
+http://127.0.0.1:8899/live.m3u8?ch=cctv13&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-14 少儿
+http://127.0.0.1:8899/live.m3u8?ch=cctv14&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-15 音乐
+http://127.0.0.1:8899/live.m3u8?ch=cctv15&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-16 奥林匹克
+http://127.0.0.1:8899/live.m3u8?ch=cctv16&br=hd
+#EXTINF:-1 group-title="央视直播 480P",CCTV-17 农业农村
+http://127.0.0.1:8899/live.m3u8?ch=cctv17&br=hd
+#EXTINF:-1 group-title="卫视频道",北京卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002309&cnlid=2024052703
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002521&cnlid=2024171103
+#EXTINF:-1 group-title="卫视频道",东方卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002483&cnlid=2024054503
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002520&cnlid=2024054703
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002475&cnlid=2024054803
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002508&cnlid=2024171203
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002485&cnlid=2024060903
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002509&cnlid=2024060703
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002498&cnlid=2029797003
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002506&cnlid=2024055603
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002531&cnlid=2024061103
+#EXTINF:-1 group-title="卫视频道",深圳卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002481&cnlid=2024061303
+#EXTINF:-1 group-title="卫视频道",四川卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002516&cnlid=2024061403
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002525&cnlid=2029797303
+#EXTINF:-1 group-title="卫视频道",福建东南卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002484&cnlid=2024061503
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002490&cnlid=2024061603
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002503&cnlid=2024061703
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002505&cnlid=2024171303
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002532&cnlid=2024171403
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002493&cnlid=2024171503
+#EXTINF:-1 group-title="卫视频道",山东卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600002513&cnlid=2029787903
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600152137&cnlid=2019927003
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190405&cnlid=2025561503
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190400&cnlid=2029795103
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190408&cnlid=2025561703
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190737&cnlid=2025608503
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190401&cnlid=2025561203
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190402&cnlid=2025561303
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190407&cnlid=2025560803
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190406&cnlid=2025559103
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600190403&cnlid=2025558003
+#EXTINF:-1 group-title="卫视频道",中国教育电视台1频道
+http://127.0.0.1:8899/ysp.m3u8?ch=600171827&cnlid=2022823801
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://127.0.0.1:8899/ysp.m3u8?ch=600152138&cnlid=2019927403
