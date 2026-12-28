@@ -1,10 +1,10 @@
 ﻿{
-  "spider": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/lh.jar?v=20261228f",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/lh.jar?v=20261228f",
   "lives": [
     {
       "name": "央视直播",
       "type": 1,
-      "url": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/cctv_live.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/cctv_live.m3u"
     },
     {
       "name": "央视直播(本地)",
