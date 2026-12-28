@@ -1,5 +1,5 @@
 ﻿{
-  "spider": "./lh.jar",
+  "spider": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/lh.jar?v=20261228j",
   "lives": [
     {
       "name": "央视直播",
