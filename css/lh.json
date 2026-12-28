@@ -1,8 +1,13 @@
 ﻿{
-  "spider": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/lh.jar?v=20261228d",
+  "spider": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/lh.jar?v=20261228e",
   "lives": [
     {
       "name": "央视直播",
+      "type": 1,
+      "url": "https://raw.githubusercontent.com/lehuoshe/lehuoshe.github.io/main/css/cctv_live.m3u"
+    },
+    {
+      "name": "央视直播(本地)",
       "type": 1,
       "url": "http://127.0.0.1:8899/channels.m3u"
     }
