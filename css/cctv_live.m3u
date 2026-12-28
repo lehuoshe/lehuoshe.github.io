@@ -35,42 +35,6 @@ http://127.0.0.1:8899/live.m3u8?ch=cctv15
 http://127.0.0.1:8899/live.m3u8?ch=cctv16
 #EXTINF:-1 group-title="央视直播（自动）",CCTV-17 农业农村
 http://127.0.0.1:8899/live.m3u8?ch=cctv17
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-1 综合
-http://127.0.0.1:8899/live.m3u8?ch=cctv1&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-2 财经
-http://127.0.0.1:8899/live.m3u8?ch=cctv2&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-3 综艺
-http://127.0.0.1:8899/live.m3u8?ch=cctv3&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-4 中文国际
-http://127.0.0.1:8899/live.m3u8?ch=cctv4&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-5 体育
-http://127.0.0.1:8899/live.m3u8?ch=cctv5&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-5+ 体育赛事
-http://127.0.0.1:8899/live.m3u8?ch=cctv5p&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-6 电影
-http://127.0.0.1:8899/live.m3u8?ch=cctv6&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-7 国防军事
-http://127.0.0.1:8899/live.m3u8?ch=cctv7&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-8 电视剧
-http://127.0.0.1:8899/live.m3u8?ch=cctv8&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-9 纪录
-http://127.0.0.1:8899/live.m3u8?ch=cctv9&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-10 科教
-http://127.0.0.1:8899/live.m3u8?ch=cctv10&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-11 戏曲
-http://127.0.0.1:8899/live.m3u8?ch=cctv11&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-12 社会与法
-http://127.0.0.1:8899/live.m3u8?ch=cctv12&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-13 新闻
-http://127.0.0.1:8899/live.m3u8?ch=cctv13&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-14 少儿
-http://127.0.0.1:8899/live.m3u8?ch=cctv14&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-15 音乐
-http://127.0.0.1:8899/live.m3u8?ch=cctv15&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-16 奥林匹克
-http://127.0.0.1:8899/live.m3u8?ch=cctv16&br=pd
-#EXTINF:-1 group-title="央视直播 1080P",CCTV-17 农业农村
-http://127.0.0.1:8899/live.m3u8?ch=cctv17&br=pd
 #EXTINF:-1 group-title="央视直播 720P",CCTV-1 综合
 http://127.0.0.1:8899/live.m3u8?ch=cctv1&br=td
 #EXTINF:-1 group-title="央视直播 720P",CCTV-2 财经
